@@ -1,16 +1,20 @@
-## Hi there 👋
+### Robert Kelly
 
-<!--
-**RobertJKelly/RobertJKelly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Computer Science student at Temple University (B.S., Dec 2026), focused on identity and access management and cloud security.
 
-Here are some ideas to get you started:
+**Current work**
+- Building hands-on labs in Active Directory and Azure Entra ID (hybrid identity, SSO, conditional access)
+- Coursework in digital forensics, algorithms, cloud computing, and networking
+- Tooling: Kali Linux, Wireshark, Nmap, Autopsy, Metasploitable, Azure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Certifications**
+- CompTIA A+
+- CompTIA Cloud+ (in progress)
+- CompTIA Security+ (in progress)
+
+**Interests**
+Identity engineering, cloud security architecture, and applied OSINT.
+
+Most of the repos on this profile are coursework and personal projects from my time at Temple — quality and scope vary. Pinned repos reflect current work.
+
+📫 bkelly9879@gmail.com

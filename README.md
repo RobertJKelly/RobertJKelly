@@ -8,7 +8,6 @@ Senior Computer Science student at Temple University (B.S., Dec 2026), focused o
 - Tooling: Kali Linux, Wireshark, Nmap, Autopsy, Metasploitable, Azure
 
 **Certifications**
-- CompTIA A+
 - CompTIA Cloud+ (in progress)
 - CompTIA Security+ (in progress)
 
